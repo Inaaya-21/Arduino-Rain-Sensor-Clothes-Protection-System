@@ -1,0 +1,65 @@
+Arduino Rain Sensor Clothes Protection System
+
+The Arduino Rain Sensor Clothes Protection System is an automated system designed to protect clothes from unexpected rainfall.
+
+It uses a rain sensor to detect raindrops and an Arduino microcontroller to control the movement of a clothes-drying rack. When rain is detected, the system automatically moves the clothes to a sheltered area, preventing them from getting wet.
+
+This project aims to reduce manual effort and provide a simple, affordable and smart solution for everyday use.
+
+Objectives
+
+- To detect rainfall automatically using a rain sensor.
+- To automate the movement of a clothes-drying rack.
+- To protect clothes from unexpected rain.
+- To reduce human effort and manual monitoring.
+- To develop a cost-effective smart home solution.
+
+Components Required
+
+- Arduino Uno
+- Rain Sensor Module
+- Servo Motor / Motor Mechanism
+- Jumper Wires
+- Breadboard
+- External Power Supply (if required)
+- Mechanical frame for the clothes rack
+
+Working Principle
+
+1. The rain sensor continuously monitors the surroundings for raindrops.
+2. When rain is detected, the sensor sends a signal to the Arduino.
+3. The Arduino processes the signal.
+4. The Arduino activates the motor mechanism.
+5. The clothes rack moves towards a sheltered area.
+6. When the rain stops, the system can return the rack to its original position.
+
+Technologies Used
+
+- Arduino Programming (C/C++)
+- Embedded Systems
+- Sensor-Based Automation
+- Microcontroller Technology
+
+Key Features
+
+- Automatic rain detection
+- Reduced manual intervention
+- Simple and affordable design
+- Real-time sensor monitoring
+- Improved protection of clothes
+
+Applications
+
+- Residential buildings
+- Apartments
+- Balconies and terraces
+- Automated clothes-drying systems
+
+Future Improvements
+
+- Integration of a weather forecasting system.
+- Mobile application for remote monitoring.
+- Addition of an IoT-based notification system.
+- Improved mechanical design for larger drying racks.
+- Automatic operation based on weather conditions.
+This project is developed for educational purposes.
