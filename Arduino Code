@@ -1,0 +1,36 @@
+#include <Servo.h>
+
+Servo clothesServo;
+
+const int rainSensor = A0;
+const int servoPin = 9;
+
+int rainValue;
+int rainThreshold = 500;
+
+void setup()
+{
+  Serial.begin(9600);
+  clothesServo.attach(servoPin);
+  clothesServo.write(0);
+}
+
+void loop()
+{
+  rainValue = analogRead(rainSensor);
+
+  Serial.println(rainValue);
+
+  if (rainValue < rainThreshold)
+  {
+    clothesServo.write(90);  // Pull rack inward
+    Serial.println("Rain detected!");
+  }
+  else 
+  {
+    clothesServo.write(0);   // Return rack
+    Serial.println("No rain detected.");
+  }
+
+  delay(500);
+}
